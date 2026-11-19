@@ -1,5 +1,6 @@
-# SPDX-License-Identifier: Apache-2.0 Yescrypt password hashing library From:
-# https://github.com/openwall/yescrypt
+# SPDX-License-Identifier: Apache-2.0
+# Yescrypt password hashing library from https://github.com/openwall/yescrypt.
+# The upstream source files are distributed under BSD-2-Clause.
 
 set(YESCRYPT_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/dependencies/yescrypt")
 

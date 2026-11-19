@@ -2,8 +2,8 @@
 #define MyAppVersion "@IMAGER_VERSION_STR@"
 #define MyAppPublisher "Laerdal Medical"
 #define LaerdalSoftwareURL "https://www.laerdal.com"
-#define ImagerRepoRootURL "https://github.com/laerdal/simserver-imager"
-#define ImagerRepoIssuesURL "https://github.com/laerdal/simserver-imager/issues"
+#define ImagerRepoRootURL "https://github.com/Laerdal-Medical/simserver-imager"
+#define ImagerRepoIssuesURL "https://github.com/Laerdal-Medical/simserver-imager/issues"
 #define MyAppExeName "laerdal-simserver-imager.exe"
 
 [Setup]

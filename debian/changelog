@@ -1,3 +1,12 @@
+laerdal-simserver-imager (1.0.14~unreleased) UNRELEASED; urgency=medium
+
+  * Disable telemetry by default for new builds
+  * Include yescrypt attribution and license terms in distribution metadata
+  * Correct repository and issue links in package metadata and the Windows installer
+  * Ignore local JetBrains IDE settings and remove an obsolete release plan
+
+ -- Laerdal Medical <support@laerdal.com>  Thu, 19 Nov 2026 12:35:09 +0100
+
 laerdal-simserver-imager (1.0.13) stable; urgency=medium
 
   * Apply clang-format 19 to Laerdal-created C++ headers and sources, preserving

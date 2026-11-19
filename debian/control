@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Laerdal Medical <support@laerdal.com>
 Build-Depends: debhelper-compat (= 13), cmake, libgnutls28-dev, liburing-dev, dh-exec
 Standards-Version: 4.1.2
-Homepage: https://github.com/laerdal/simserver-imager
+Homepage: https://github.com/Laerdal-Medical/simserver-imager
 
 Package: laerdal-simserver-imager
 Build-Profiles: <desktop>

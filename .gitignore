@@ -6,6 +6,7 @@ src/.cache/clangd
 obj-**
 
 # IDE Configurations
+.idea/
 .vscode
 .zed
 

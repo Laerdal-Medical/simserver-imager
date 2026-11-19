@@ -21,7 +21,7 @@
     </p>
   </description>
   <launchable type="desktop-id">com.laerdal.simserver-imager.desktop</launchable>
-  <url type="homepage">https://github.com/laerdal/simserver-imager</url>
+  <url type="homepage">https://github.com/Laerdal-Medical/simserver-imager</url>
   <provides>
     <binary>laerdal-simserver-imager</binary>
   </provides>
@@ -32,4 +32,3 @@
     <content_attribute id="social-info">moderate</content_attribute>
   </content_rating>
 </component>
-
